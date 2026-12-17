@@ -1,0 +1,3 @@
+/* Omaha only (Claude round 1, 2026-12-15): hero photo is anchored to the bottom so the skyline, not the sky, fills the hero.
+   Linked only from omaha.html; shared style.css / v2.css unchanged. */
+.hero3-img img{object-position:center bottom}
